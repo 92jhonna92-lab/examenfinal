@@ -6,7 +6,7 @@ while True:
     palabra=palabra.split()
     print("Validado", palabra)
     
-    if "fin" not in palabra:
+    if "FIN" not in palabra:
         print("No contiene la palabra fin")
     else:
         print("Tiene la pabra fin")
