@@ -1,12 +1,12 @@
 ##bucle autentificacion
 while True:
     palabra=input("Ingrese usuario: ")
-    palabra=palabra.upper()
+    palabra=palabra.lower()
     print("En mayusculas", palabra)
     palabra=palabra.split()
     print("Validado", palabra)
     
-    if "FIN" not in palabra:
+    if "fin" not in palabra:
         print("No contiene la palabra fin")
     else:
         print("Tiene la pabra fin")
